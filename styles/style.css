@@ -25,7 +25,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 100px;
+    gap: 20%;
     width: auto;
     top: 0;
     position: fixed;
@@ -89,7 +89,7 @@ body {
 }
 
 .apresentacao__texto{
-    width: 600px;
+    width: 70%;
 }
 
 .apresentacao__texto__titulo{
@@ -116,17 +116,16 @@ body {
     display: flex;
     justify-content: flex-start;
     margin-top: 4%;
-    gap: 40px;
+    gap: 5%;
 }
 
 .apresentacao__texto__links__link{
     background-color: var(--laranja);
     color: var(--fundo-branco);
-    width: 170px;
+    width: 25%;
     text-align: center;
     font-size: 110%;
     text-decoration: none;
-    height: 30px;
     padding: 1.5% 0 0 0;
     font-family: var(--fonte-secundaria);
     font-optical-sizing: auto;
@@ -141,11 +140,10 @@ body {
 .apresentacao__texto__links__link-2{
     border: 1px solid var(--fundo-branco);
     color: var(--fundo-branco);
-    width: 170px;
+    width: 25%;
     text-align: center;
     font-size: 110%;
     text-decoration: none;
-    height: 30px;
     padding: 1.5% 0 0 0;
     font-family: var(--fonte-secundaria);
     font-optical-sizing: auto;
@@ -180,7 +178,7 @@ body {
 .aba-responsavel__texto{
     margin-left: 10%;
     margin-right: 10%;
-    width: 500px;
+    width: 70%;
     font-size: 150%;
     color: var(--laranja);
     font-family: var(--fonte-secundaria);
@@ -195,11 +193,11 @@ body {
     color: var(--fundo-branco);
     margin-right: 10%;
     font-size: 130%;
-    height: 45px;
-    width: 160px;
+    width: 14%;
     display: flex;
     justify-content: center;
     padding-top: 1.2%;
+    padding-bottom: 1.2%;
     text-decoration: none;
     font-family: var(--fonte-secundaria);
     font-optical-sizing: auto;
@@ -220,7 +218,7 @@ body {
 
 .aba-quem-somos__texto {
     padding: 5% 10% 5% 10%;
-    width: 700px;
+    width: 60%;
 }
 
 .aba-quem-somos__texto__sobre{
@@ -230,8 +228,8 @@ body {
     font-optical-sizing: auto;
     font-weight: 550;
     font-style: normal;
-    margin-bottom: 20px;
-    margin-top: 20px;
+    margin-bottom: 3%;
+    margin-top: 3%;
 }
 
 .aba-quem-somos__texto__quem-somos{
@@ -248,8 +246,8 @@ body {
     font-optical-sizing: auto;
     font-weight: 400;
     font-style: normal;  
-    width: 400px;
-    margin-bottom: 50px;
+    width: 50%;
+    margin-bottom: 6%;
     color: var(--fundo-branco);
 }
 
@@ -274,7 +272,7 @@ body {
 .lista-quem-somos {
     display: flex;
     justify-content: space-between;
-    margin-bottom: 50px;
+    margin-bottom: 8%;
 }
 
 .aba-quem-somos__texto__luiz{
@@ -296,7 +294,7 @@ body {
 }
 
 .rodape {
-    padding: 5% 10% 10% 10%;
+    padding: 5% 10% 0 10%;
     background-color: var(--fundo);
 }
 
@@ -320,26 +318,36 @@ body {
     font-optical-sizing: auto;
     font-weight: 600;
     font-style: normal;
-    margin-bottom: 10px;
+    margin-bottom: 3%;
 }
 
 .rodape-cima__texto{
-    width: 250px;
+    width: 80%;
     font-family: var(--fonte-principal);
     font-optical-sizing: auto;
     font-weight: 300;
     font-style: normal;
 }
 
+.rodape-cima__sede{
+    margin-right: -5%;
+}
+
 .rodape-cima__botao-contato {
-    width: 250px;
     background-color: var(--laranja);
-    font-size: larger;
-    padding: 10px 40px 10px 40px;
-    text-decoration: none;
     color: var(--fundo-branco);
-    font-family: var(--fonte-principal);
+    margin-right: 10%;
+    font-size: 120%;
+    width: 140%;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 10%;
+    padding-top: 10%;
+    text-decoration: none;
+    font-family: var(--fonte-secundaria);
     font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
 }
 
 .rodape-cima__botao-contato:hover{
@@ -354,12 +362,36 @@ body {
 }
 
 .politicas{
-    margin-top: 50px;
+    margin-top: 5%;
 }
 
 .politicas-texto{
     text-decoration: none;
     color: var(--preto);
+}
+
+.criador{
+    color: #272727;
+    text-transform: uppercase;
+    font-size: larger;
+    text-align: center;
+    padding: 4%;
+    font-weight: 600;
+}
+
+.criador-link {
+    text-decoration: none;
+
+}
+
+.criador-detalhes{
+    font-size: 110%;
+    color: var(--preto);
+}
+
+.criador-detalhes:hover{
+    color: var(--botao-press);
+    transition: 0.5s;
 }
 
 .reduzindo {

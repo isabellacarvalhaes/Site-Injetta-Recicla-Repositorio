@@ -126,7 +126,7 @@ body {
     text-align: center;
     font-size: 110%;
     text-decoration: none;
-    padding: 1.5% 0 0 0;
+    padding: 1.5% 0 1.5% 0;
     font-family: var(--fonte-secundaria);
     font-optical-sizing: auto;
     font-weight: 450;

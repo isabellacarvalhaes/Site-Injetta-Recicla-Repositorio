@@ -1083,4 +1083,23 @@ button{
         width: 300px;
         height: 400px;
     }
+
+    .politicas-ambas{
+        padding-top: 20%;
+        padding-bottom: 20%;
+    }
+
+    .politicas-ambas-conteudo{
+        width: 80%;
+    }
+
+    .politicas-ambas-titulo{
+        font-size: 190%;
+        text-align: center;
+        margin-bottom: 7%;
+    }
+
+    .politicas-ambas-texto{
+        font-size: 100%;
+    }
 }

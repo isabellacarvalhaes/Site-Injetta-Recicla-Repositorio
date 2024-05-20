@@ -899,11 +899,13 @@ button{
     }
 
     .rodape-cima__sede{
-        margin-right: 1%;
+        margin-right: -2%;
+        margin-right: 5%;
     }
 
     .rodape-cima__botao-contato{
         text-align: center;
+        width: 110%;
     }
 
     .rodape-baixo{

@@ -881,6 +881,7 @@ button{
         margin: 2%;
         margin-left: -5%;
         margin-right: 5%;
+        margin-bottom: 5%;
     }
 
     .rodape-cima__logo{
@@ -913,4 +914,101 @@ button{
         margin-bottom: 3%;
     }
     
+    .ultima-linha{
+        margin-bottom: 7%;
+    }
+    
+    .reduzindo{
+        padding-top: 40%;
+        padding-bottom: 15%;
+    }
+
+    .reduzindo-apresentacao{
+        font-size: 120%;
+    }
+
+    .reduzindo-titulo{
+        font-size: 230%;
+    }
+
+    .reduzindo-texto{
+        font-size: 110%;
+        width: 100%;
+    }
+
+    .etapas{
+        padding: 10%;
+    }
+
+    .etapas-texto{
+        margin-bottom: 10%;
+    }
+
+    .etapas-1{
+        width: 70%;
+    }
+
+    .etapas-botao-1{
+        width: 80%;
+    }
+
+    .etapas-2{
+        width: 70%;
+        margin-left: 30%;
+    }
+
+    .etapas-3{
+        width: 90%;
+    }
+
+    .etapas-botao-3{
+        width: 90%;
+    }
+
+    .feedback{
+        flex-direction: column
+    }
+
+    .texto-feed{
+        margin-bottom: 5%;
+    }
+
+    .feedback-partes {
+        padding: 10%;
+    }
+
+    .imagem-aspas{
+        width: 20%;
+    }
+
+    .titulo-feed{
+        font-size: 140%;
+        margin-bottom: 5%;
+    }
+
+    .texto-feed{
+        font-size: 100%;
+    }
+
+    .titulo-voluntario{
+        font-size: 170%;
+    }
+    
+    .subtitulo-voluntario{
+        font-size: 100%;
+        margin-bottom: 10%;
+    }
+
+    .botao-tema{
+        display: flex;
+        margin-left: auto;
+    }
+
+    .enviar-sugestao{
+        width: 80%;
+    }
+
+    .voluntario-form{
+        width: 100%;
+    }
 }

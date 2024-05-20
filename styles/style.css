@@ -1011,4 +1011,35 @@ button{
     .voluntario-form{
         width: 100%;
     }
+
+    .galeria{
+        padding-top: 5%;
+    }
+
+    .galeria-texto{
+        padding: 10%;
+    }
+
+    .galeria-titulo{
+        font-size: 110%;
+    }
+
+    .galeria-subtitulo{
+        font-size: 90%;
+    }
+
+    .video{
+        width: 150%;
+        display: flex;
+        margin: 0%;
+        align-self: center;
+        margin-left: -25%;
+        margin-right: auto;
+    }
+
+    .fotos{
+        margin: 0%;
+        margin-top: 10%;
+        margin-bottom: 10%;
+    }
 }

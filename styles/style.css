@@ -1046,4 +1046,41 @@ button{
     .brinquedo:hover{
         width: 40%;
     }
+
+    .enviar-produto{
+        padding-top: 20%;
+        padding-bottom: 20%;
+    }
+
+    .titulo-quadro{
+        font-size: 150%;
+    }
+
+    .subtitulo-quadro{
+        font-size: 105%;
+        padding: 5%;
+    }
+
+    .quadro{
+        width: 80%;
+        padding: 5%;
+        font-size: 90%;
+    }
+
+    .form-quadro-tema{
+        font-size: 100%;
+    }
+
+    .form-quadro-caixa{
+        margin-bottom: 6%;
+    }
+
+    .botão-enviar-produto{
+        width: 60%;
+    }
+
+    .mapa{
+        width: 300px;
+        height: 400px;
+    }
 }

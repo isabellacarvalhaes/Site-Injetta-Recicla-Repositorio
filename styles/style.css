@@ -31,7 +31,6 @@
     position: fixed;
     width: 100%;
 }
-
 .logo-cabecalho{
     width: 15%;
 }
@@ -756,4 +755,159 @@ button{
 .brinquedo:hover{
     width: 30%;
     transition: all 1s ease-in-out;
+}
+
+@media (max-width: 420px) {
+    .cabecalho {
+        padding: 5%;
+        gap: 0%;
+        width: 90vw;
+    }
+
+    .logo-cabecalho{
+        width: 0;
+    }
+
+    .img-cabecalho{
+        width: 0;
+    }
+
+    .nav-cabecalho{
+        font-size: 70%;
+        margin: auto;
+        align-items: start;
+    }
+
+    .navegacoes{
+        gap: 1%;
+        text-align: center;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .apresentacao-fundo{
+        background-color: var(--fundo-branco);
+        background-image: none;
+        margin-top: 0%;
+    }
+
+    .apresentacao__texto{
+        color: var(--preto);
+        font-size: 80%;
+        margin-top: 20%;
+        margin-bottom: 2%;
+    }
+
+    .logo-branca{
+        width: 0%;
+    }
+
+    .apresentacao__texto__titulo{
+        color: var(--preto);
+        line-height: 110%;
+    }
+
+    .apresentacao__texto_subtitulo{
+        color: var(--preto);
+        margin-bottom: 10%;
+    }
+
+    .apresentacao__texto__links{
+        gap: 10%;
+    }
+
+    .apresentacao__texto__links__link-2{
+        width: 50%;
+        color: var(--preto);
+        border: 1px solid var(--preto);
+    }
+    
+    .apresentacao__texto__links__link{
+        width: 50%;
+    }
+
+    .aba-responsavel{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .aba-responsavel__texto{
+        display: flex;
+        width: 90%;
+        margin: 5%;
+        margin-bottom: 3%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .aba-responsavel__frase{
+        font-size: 70%;
+    }
+
+    .aba-responsavel__texto{
+        font-size: 120%;
+    }
+
+    .saiba-mais-botao {
+        width: 50%;
+        display: flex;
+        margin: 0;
+        margin-bottom: 10%;
+    }
+
+    .aba-quem-somos{
+        background-image: none;
+        background-color: var(--marrom);
+        padding-top: 10%;
+        padding-bottom: 10%;
+    }
+
+    .aba-quem-somos__texto {
+        width: 80%;
+    }
+
+    .aba-quem-somos__texto__comprometimento{
+        width: 80%;
+    }
+
+    .aba-quem-somos__texto__números{
+        font-size: 140%;
+    }
+
+    .rodape-cima{
+        display: flex;
+        flex-direction: row;
+        margin: 2%;
+        margin-right: 5%;
+    }
+
+    .rodape-cima__logo{
+        width: 0%;
+    }    
+
+    .logo-rodape{
+        image-rendering: none;
+    }
+
+    .rodape-cima__titulo{
+        font-size: 90%;
+
+    }
+    .rodape-cima__texto{
+        font-size: 80%;
+    }
+
+    .rodape-cima__sede{
+        margin-right: 1%;
+    }
+
+    .rodape-cima__botao-contato{
+        text-align: center;
+    }
+
+    .rodape-baixo{
+        margin-bottom: 3%;
+    }
+    
 }
